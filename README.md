@@ -7,7 +7,7 @@
 </h1>
 
 <h3 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=4000&color=4440FF&pause=500&center=true&random=false&width=1000&lines=Programmer+%7C+Ethical+Hacker+%7C+Open+Source+Dev" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=4000&color=4440FF&pause=500&center=true&random=false&width=1000&lines=Programmer+%7C+Ethical+Hacker+%7C+Automation+Dev" />
 </h3>
 
 </div>
